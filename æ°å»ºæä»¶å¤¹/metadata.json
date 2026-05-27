@@ -1,0 +1,6 @@
+{
+  "name": "AI Runtime OS",
+  "description": "一句话开店核心调度与商户总后台。高度安全编排底层自治的多智能体网络协同、实时监控全局商户店铺示例、多通道定价管控、高并发BullMQ任务队列并直连受控API。所有商户操作及微服务操作均受控于本安全防御调度系统。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
